@@ -38,7 +38,7 @@
     (GEEK-CAMP 2025 Vol.1 / GEEK-HAKU 2025 Vol.2).
   </p>
   
-  <strong>🔗Service URL :  </strong>   <a href="https://notepia.iniad.org.uk" target="_blank">https://notepia.iniad.org.uk</a>
+  <strong>🔗Service URL :  </strong>   <a href="https://notepia.sora-bebe.com" target="_blank">https://notepia.sora-bebe.com</a>
   <br>
  
   <strong>👤My Responsibilities :</strong>
